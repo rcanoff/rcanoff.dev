@@ -1,0 +1,15 @@
+{
+  "name": "rcanoff.dev",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.5.0",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "bun src/build.ts",
+    "dev": "bun --watch src/build.ts --serve"
+  },
+  "devDependencies": {
+    "@types/bun": "1.5.0",
+    "typescript": "7.1.2"
+  }
+}
